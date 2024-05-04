@@ -149,3 +149,24 @@
 
 - Permission changes based on feedback
 - More GPO work, maybe go back to the NVIDIA settings to see if we can do anything there. 
+
+### Week 13
+
+### Summary of Accomplishments, Tasks Worked on, and Tasks Completed
+
+- Not a whole lot of new stuff happened this week. Mainly consisted of more polishing the final product (or as final as we can get it given time and budget restrictions) as well as polishing the documentation for the other Esports managers so they have the easiest time understanding how to navigate the new system. 
+
+### Issues Encountered and How They Were Addressed
+
+- GPOs were a bit too strict, prevented Esports managers from creating accounts as well as remoting into the domain controller. 
+
+### Skills Acquired or Strengthened and Lessons Learned
+
+- Handoff documentation
+- GPO troubleshooting
+- Effective communication with colleagues
+
+### Thoughts/Ideas That may Impact the Next Week of Work on the Project
+
+- Not much, about done. 
+- Wish we could have had some actual servers, but budget restrictions prevented that. 
