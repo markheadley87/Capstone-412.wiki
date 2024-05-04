@@ -2,6 +2,7 @@
 
 ## Sprint 1
 
+### Week 2
 ### Summary of Accomplishments, Tasks Worked on, and Tasks Completed
 
 - Not much has been done so far, go over why in the issues tab
