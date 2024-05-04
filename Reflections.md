@@ -84,3 +84,23 @@
 
 - Setup a VPN to connect to the space internet for management?
 - Research NVIDIA settings
+
+### Week 10
+
+### Summary of Accomplishments, Tasks Worked on, and Tasks Completed
+
+- Got in touch with Advisor about making some upgrades. Notably, actual servers in the datacenter to improve redundancy and improve security as it wouldn't just be an old gaming PC. Still a lot of talks need to happen and since budget is a common theme of issue this semester it's unlikely that happens before summer. 
+
+### Issues Encountered and How They Were Addressed
+
+- Only issues coming from budget for improvements we want to make, and general steam and Nvidia problems from before
+
+### Skills Acquired or Strengthened and Lessons Learned
+
+- Researching obscure issues, personable skills dealing with people who aren't tech savvy
+
+### Thoughts/Ideas That may Impact the Next Week of Work on the Project
+
+- Applocker?
+- Real rack servers?
+- Differing settings for the competition room
