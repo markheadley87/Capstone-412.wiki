@@ -1,8 +1,8 @@
 # Welcome to my Reflections Page. I'll go over what went right, what went wrong, and what I could've done better!
 
-## Sprint 1
+# Sprint 1
 
-### Week 2
+## Week 2
 ### Summary of Accomplishments, Tasks Worked on, and Tasks Completed
 
 - Not much has been done so far, go over why in the issues tab
