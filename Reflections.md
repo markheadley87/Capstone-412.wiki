@@ -42,3 +42,26 @@
 - Update the server to 2022?
 - Create a discord bot for user creation?
 - Setting up proper GPO restrictions
+
+## Sprint 3
+
+### Week 8
+
+### Summary of Accomplishments, Tasks Worked on, and Tasks Completed
+
+- Mostly just documentation, especially for the other space managers so they can create users when we're not around easier. This documentation can be found [here](https://github.com/tkdkel/Facility-Manager-Guides)
+
+### Issues Encountered and How They Were Addressed
+
+- Steam is an admin program and doesn't respond to GPO restrictions set
+- NVIDIA settings are driver level and doesn't reset on user signouts
+
+### Skills Acquired or Strengthened and Lessons Learned
+
+- Researching GPOs
+- Working on documentation for less tech savvy people
+
+### Thoughts/Ideas That may Impact the Next Week of Work on the Project
+
+- Discord bot yet?
+- NVIDA settings reset research?
