@@ -18,3 +18,27 @@
 ### Thoughts/Ideas That may Impact the Next Week of Work on the Project
 
 - Try to figure out more cost effective Plan A's so that there's less need to rely on a Plan B
+
+## Week 3
+
+### Summary of Accomplishments, Tasks Worked on, and Tasks Completed
+
+- Got the OK to start on our new version of the project. This is creating a domain for the space using a windows server to be the ADDS. We managed to get an old unused PC up and running windows server edition with a decent sized hiccup when it came to network drivers, but I have a friend who helped me out working that out. Also tested the Domain by creating some user accounts for a couple people and computers. All went pretty smoothly.
+
+### Issues Encountered and How They Were Addressed
+
+- Issue #1 was getting a windows server license, will need to work on that more because its expensive but hoping Champo Support or someone else can hook us up with a key so we can not use the Eval license on the server
+- While trying to install windows server edition, the Alienware PC's have a version of BIOS that doesnt like to play nicely with booting from a USB, so I had to just install windows server straight from the exe that you find in a windows boot USB to bypass this "block"
+- Once windows server was installed, I had some issues with the network card not being recognized. I follow through fixing that problem [here](https://github.com/markheadley87/Esports-Space-Setup-Guide/wiki/General-Documentation-of-the-E%E2%80%90Sports-Space-Domain-Setup)
+
+### Skills Acquired or Strengthened and Lessons Learned
+
+- Communication improvements 
+- Gathering resources from online and through personal connections
+- General troubleshooting
+
+### Thoughts/Ideas That may Impact the Next Week of Work on the Project
+
+- Update the server to 2022?
+- Create a discord bot for user creation?
+- Setting up proper GPO restrictions
