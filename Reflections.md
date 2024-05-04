@@ -127,3 +127,25 @@
 
 - Servers?
 - Automated account creation?
+
+### Week 12
+
+### Summary of Accomplishments, Tasks Worked on, and Tasks Completed
+
+- Most of the accomplishments were working on GPOs and implementing them so that they improved upon the security, but tried to limit the amount of frustration coming from the general userbase at the Esports space. Balancing around security and the freedom needed for competition days is an interesting balance. Includes lots of troubleshooting. 
+
+### Issues Encountered and How They Were Addressed
+
+- Dealing with crashing computers while doing important work. Just keep it moving, you can always write it again. 
+- General burnout. Pace yourself
+
+### Skills Acquired or Strengthened and Lessons Learned
+
+- Implementing GPOs
+- Troubleshooting GPOs
+- Dealing with "customers" and their issues related to the GPOs
+
+### Thoughts/Ideas That may Impact the Next Week of Work on the Project
+
+- Permission changes based on feedback
+- More GPO work, maybe go back to the NVIDIA settings to see if we can do anything there. 
