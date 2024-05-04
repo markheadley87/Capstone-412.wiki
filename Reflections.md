@@ -65,3 +65,22 @@
 
 - Discord bot yet?
 - NVIDA settings reset research?
+
+### Week 9
+
+### Summary of Accomplishments, Tasks Worked on, and Tasks Completed
+
+- Really just general research, talking about improvements/next steps with Christian, and documentation, break this week so not much going on.
+
+### Issues Encountered and How They Were Addressed
+
+- Chrome remote desktop only allows one google account to be connected to the server at a time, makes it very inconvenient for Kel and I to manage the server remotely whenever we need to unless we ask the other person. 
+
+### Skills Acquired or Strengthened and Lessons Learned
+
+- More documentation
+
+### Thoughts/Ideas That may Impact the Next Week of Work on the Project
+
+- Setup a VPN to connect to the space internet for management?
+- Research NVIDIA settings
