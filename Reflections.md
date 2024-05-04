@@ -104,3 +104,26 @@
 - Applocker?
 - Real rack servers?
 - Differing settings for the competition room
+
+## Sprint 4
+
+### Week 11
+
+### Summary of Accomplishments, Tasks Worked on, and Tasks Completed
+
+- Very light week with both Kel and I being sick (my fault), just generally working on the routine upkeep and sporadic account creations. 
+
+### Issues Encountered and How They Were Addressed
+
+- PC's we're "randomly" updating to WIN 11 without us prompting them, either people are seeing update buttons and just clicking yes, or the PCs updated on their own. Either way not good.
+- Dealing with sickness while being needed for troubleshooting and more explanations and help
+
+### Skills Acquired or Strengthened and Lessons Learned
+
+- Doing work while sick
+- Documentation
+
+### Thoughts/Ideas That may Impact the Next Week of Work on the Project
+
+- Servers?
+- Automated account creation?
